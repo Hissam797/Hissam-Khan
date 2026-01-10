@@ -1,17 +1,17 @@
 # Hi, I'm Hissam khan
 👋
 
-I'm a 5th-semester BCS student at COMSATS University with a passion for programming and graphic design. I enjoy working on projects that combine creativity and technology.
+I'm a 6th-semester BCS student at COMSATS University with a passion for programming and graphic design. I enjoy working on projects that combine creativity and technology.
 
 ## 🛠️ Skills
-- **Programming Languages:** C++
+- **Programming Languages:** C++ , Python
 - **Design Tools:** Adobe Illustrator, Inkscape
 - **Other Skills:** Problem Solving, Team Collaboration
 
 ## 🎓 Education
 - **Bachelor of Computer Science**  
-  COMSATS University (5th Semester)  
-  Relevant Coursework: C++, Software Development, Graphic Design
+  COMSATS University (6th Semester)  
+  Relevant Coursework: C++, Python , Software Development, Graphic Design
 
 ## 💼 Experience
 - **Graphic Designer (Part-Time)**  
@@ -24,11 +24,14 @@ I'm a 5th-semester BCS student at COMSATS University with a passion for programm
   - Tik tok game
   - library Management system
   - Quiz game
+  - CNIC Extractor
+  - distributed image processing system 
 
 ## 🌟 Interests
 - Graphic Design
 - Programming
 - Problem Solving
+- Research Analysis
 
 ## 📫 How to Reach Me
 - LinkedIn: www.linkedin.com/in/hissam-khan-24276a265
